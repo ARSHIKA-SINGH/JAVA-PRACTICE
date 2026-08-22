@@ -7,6 +7,7 @@ public class bubble_sort{
     }
     public static void bubble(int[]arr){
         boolean swapped;
+        //for each step , max item will come at last respective index
         for(int i = 0 ; i< arr.length ; i ++){
             swapped = false ; 
             for(int j = 0 ; j < arr.length - 1; j ++){
@@ -17,7 +18,8 @@ public class bubble_sort{
                     swapped = true;
                 }
             }
-            if(!swapped){
+            //if you did not swap for a particular value of i , it means that the array is sorted hence stop 
+            if(!swapped){    // or if(swapped == false)
                 break;
             }
         }
